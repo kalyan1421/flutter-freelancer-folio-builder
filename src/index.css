@@ -10,40 +10,40 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 0 0% 0%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 0 0% 0%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 0 0% 0%;
 
-    --primary: 160 84% 39%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 271 81% 56%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 0 0% 95%;
+    --secondary-foreground: 0 0% 0%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
 
-    --accent: 271 81% 56%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 0 0% 20%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 160 84% 39%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 0 0% 0%;
 
     --radius: 0.5rem;
 
     /* Custom portfolio colors */
-    --teal: 160 84% 39%;
-    --violet: 271 81% 56%;
-    --light-bg: 210 20% 98%;
-    --charcoal: 220 13% 18%;
+    --teal: 0 0% 0%;
+    --violet: 0 0% 30%;
+    --light-bg: 0 0% 98%;
+    --charcoal: 0 0% 10%;
   }
 }
 
@@ -93,15 +93,15 @@
 
 /* Gradient backgrounds */
 .gradient-teal {
-  background: linear-gradient(135deg, #14B8A6 0%, #0D9488 100%);
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
 }
 
 .gradient-violet {
-  background: linear-gradient(135deg, #A855F7 0%, #9333EA 100%);
+  background: linear-gradient(135deg, #2a2a2a 0%, #404040 100%);
 }
 
 .gradient-hero {
-  background: linear-gradient(135deg, #F7F8FA 0%, #FFFFFF 100%);
+  background: linear-gradient(135deg, #fafafa 0%, #ffffff 100%);
 }
 
 /* Hover effects */
@@ -129,9 +129,9 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-teal-500 rounded-full;
+  @apply bg-gray-800 rounded-full;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  @apply bg-teal-600;
+  @apply bg-black;
 }
